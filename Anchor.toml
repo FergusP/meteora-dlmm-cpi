@@ -1,0 +1,21 @@
+[toolchain]
+
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+dlmm_position = "4kh9PzP4e8GY8eF5xYUUrLrcs4gbV4Hpy4K5vz7yjdBg"
+
+[programs.devnet]
+dlmm_position = "4kh9PzP4e8GY8eF5xYUUrLrcs4gbV4Hpy4K5vz7yjdBg"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 \"tests/**/*.ts\""

@@ -1,0 +1,20 @@
+{
+  "name": "dlmm-position-client",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "init-position": "tsx src/init-position.ts",
+    "add-liquidity": "tsx src/add-liquidity.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.0",
+    "@solana/kit": "^2.1.0",
+    "dotenv": "^16.3.1",
+    "gill": "^0.6.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
